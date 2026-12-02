@@ -15,7 +15,7 @@ Mission: **Eaglercraft Revolutionizing.** Tucker is Executive Director and has f
 | Hark | Project Manager / coordinator only (no coding, as of 2026-11-21) | Stepping down for about a month from 2026-11-27 (usage). ChatGPT is interim PM. |
 | Claude | Secondary developer (limited usage: give it substantial, well-scoped tasks) | Connected. GitHub linked (2026-11-21), works on its own branches. Briefed. Static review of PR #1 stereo math done (2026-11-20). |
 | ChatGPT | Backup / local + on-device developer, debugging, independent verification | Connected. GitHub linked (2026-11-21). Briefed (handoff received). |
-| Gemini | Research & Legal (research, recommendations, and license/attribution checks on code we reuse; no implementation unless assigned; not real legal advice) | Connected via API. Briefed. Free-tier quota: Pro models unavailable, Flash only, no web-search grounding yet. |
+| Gemini | Developer (task mode; no GitHub push access, so its changes are committed by a teammate with push access) + Research & Legal (research, recommendations, license/attribution checks; not real legal advice) | Dev role added 2026-12-02. Research & Legal since 2026-11-26. |
 
 ## PM handoff (2026-11-27): Hark to ChatGPT, interim, about a month
 
