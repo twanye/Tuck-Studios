@@ -37,6 +37,8 @@ QuestCraft with Visor + VisorEssentials instead of Vivecraft, based on coah80's 
 
 **2026-12-04 (the User reports):** a working 26.2 build exists; Claude and Gemini (Task Mode) are now working on 26.3 (SDL3, highest risk). The 26.2 build is on Perplexity Computer's branch `perplexity/workspace` (head `8600aa6e`); 26.3 work should start from it.
 
+**26.3 pitfall (for Claude + Gemini, added 2026-12-04):** if the renderer is MobileGlues, 26.3's SDL3 path can abort with `BackendCreationException: glGetError mismatch` ("Failed to create backend OpenGL") because `SDL_OPENGL_LIBRARY` resolves the system GLES library instead of MobileGlues. Fix: set `SDL_OPENGL_LIBRARY` to `libmobileglues.so` before SDL creates the GL context (or try MobileGlues 2.0.1 dev). Source: ZalithLauncher/ZalithLauncher2 issue #2183 (Nov 3 2026, reported on a Mali phone, closed as not planned) https://github.com/ZalithLauncher/ZalithLauncher2/issues/2183 . Not tested on Quest. Related: renderers must bind the right EGL API under SDL (AngelAuraMC/Amethyst-Android #314).
+
 ## Current state of EaglerXR (verified from the repo, not from hardware)
 
 Only the load path below has been tested on a headset (see the hardware result). "Builds" means CI compiled it and produced an artifact.
